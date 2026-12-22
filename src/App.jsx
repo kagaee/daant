@@ -1,4 +1,4 @@
-import { lazy, Suspense, useCallback, useEffect, useRef, useState } from 'react'
+import { Fragment, lazy, Suspense, useEffect, useState } from 'react'
 import { useApp, set, live, toothName, SHADES } from './store.js'
 import { clinic, fees, rupees } from './config.js'
 import { clack, wake } from './sound.js'
@@ -151,7 +151,7 @@ function Decay() {
 const CROOKED = [-9, 7, -5, 11, -8, 4, -12, 9, -6, 8, -10, 5, -7, 12, -9, 6, -4, 10, -8, 7, -11, 5, -6, 9]
 function Crooked({ text }) {
   let n = 0
-  return <h2 className="crooked" aria-label={text}>{text.split(' ').map((w, i) => <span className="w" key={i} aria-hidden="true">{[...w].map((c, j) => { const r = CROOKED[n++ % CROOKED.length]; return <i key={j} style={{ '--r': r, '--y': (r * 7 % 5) - 2 }}>{c}</i> })}</span>)}</h2>
+  return <h2 className="crooked" aria-label={text}>{text.split(' ').map((w, i) => <Fragment key={i}>{i > 0 && ' '}<span className="w" aria-hidden="true">{[...w].map((c, j) => { const r = CROOKED[n++ % CROOKED.length]; return <i key={j} style={{ '--r': r, '--y': (r * 7 % 5) - 2 }}>{c}</i> })}</span></Fragment>)}</h2>
 }
 function Align() {
   const [m, setM] = useState(0)

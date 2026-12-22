@@ -110,7 +110,7 @@ input[type=range]::-moz-range-thumb{width:28px;height:34px;background:var(--ivor
 .meter{position:fixed;z-index:5;right:var(--gut);bottom:28px;text-align:right;color:var(--ivory);background:var(--blood);padding:12px 22px 16px;border-radius:14px 14px 32px 32px/14px 14px 38px 38px;opacity:0;transition:opacity .3s;pointer-events:none;display:grid;gap:2px}
 .meter b{font-size:clamp(34px,3.8vw,64px);font-variant-numeric:tabular-nums}
 
-.crooked .w{display:inline-block;white-space:nowrap;margin-right:.24em}
+.crooked .w{display:inline-block;white-space:nowrap}
 .crooked i{display:inline-block;font-style:normal;transform:translateY(calc(var(--y)*var(--crook,1)*.05em)) rotate(calc(var(--r)*var(--crook,1)*1.25deg))}
 
 .big b{font-size:clamp(56px,6vw,100px);font-variant-numeric:tabular-nums}
