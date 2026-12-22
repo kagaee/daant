@@ -224,6 +224,8 @@ dl{margin-bottom:20px}dl div{display:flex;justify-content:space-between;gap:20px
 .flat .beat{padding:40px var(--gut)}.flat .pad,.flat .slide,.flat .tag,.flat .meter,.flat .arch,.flat #polish,.flat .chart,.flat .picked,.flat .finds .plain{display:none}
 .flat{--crook:0;background:var(--blood);color:var(--ivory)}
 .flat #hero .stick{height:100svh;background:url(./poster.jpg) center/cover}.flat #hero h1{display:none}
-.flat .book{display:block;background:#ffdbe0;color:var(--blood)}
+.flat .book{display:block;background:#ffdbe0;color:var(--blood);padding:70px var(--gut)}.flat .book{display:block!important}.flat .book .panel{background:none;left:0;margin:0}.flat .only-tall{display:none}.flat .panel{background:none}
+.flat .nav .btn,.flat .first .btn,.flat .book .btn,.flat #foot .btn{background:var(--cobalt)!important;color:#fff!important}
+@media(max-aspect-ratio:1249/1000){.flat #hero .stick{background-image:url(./poster-tall.jpg)}}
 .flat #foot .stick{background:var(--pink);min-height:200px}.flat .first{height:100svh}.flat .first .sill{color:var(--blood)!important}.flat .aside,.flat #xray{display:none}.flat #foot .sill{position:relative;padding:40px 0}.flat .nav{position:absolute;background:none!important}.flat .nav,.flat #foot{color:var(--blood)}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
