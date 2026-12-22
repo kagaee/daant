@@ -94,7 +94,7 @@ function script(m) { // m: portrait phone
 
 let track = [], marks = {}
 export function measure() {
-  live.vh = innerHeight; live.aspect = innerWidth / innerHeight; live.phone = live.aspect < .85
+  live.vh = innerHeight; live.aspect = innerWidth / innerHeight; live.phone = live.aspect < 1.25 // same line the stylesheet draws
   const vh = live.vh
   marks = {}
   const info = document.getElementById('info')?.getBoundingClientRect()

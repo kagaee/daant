@@ -190,7 +190,7 @@ dl{margin-bottom:20px}dl div{display:flex;justify-content:space-between;gap:20px
 
 .only-tall{display:none}
 /* tall screens: the model on top, the words underneath */
-@media(max-aspect-ratio:11/10){
+@media(max-aspect-ratio:1249/1000){
   .finds,#xray .panel{max-width:36rem}
   body{font-size:17px}
   h2{font-size:clamp(29px,7.6vw,48px)}
@@ -211,10 +211,12 @@ dl{margin-bottom:20px}dl div{display:flex;justify-content:space-between;gap:20px
   .two{grid-template-columns:1fr}
   .visit ol{display:grid}.visit li{grid-template-columns:calc(var(--m)*8px + 60px) 1fr;column-gap:14px}.visit i{grid-row:span 2;margin:0 0 8px;padding:14px 10px 12px;align-self:start;border-radius:6px 6px 14px 14px}
 }
-@media(min-aspect-ratio:11/10) and (max-height:760px){
+@media(min-aspect-ratio:5/4) and (max-height:760px){
   body{font-size:16.5px}h2{font-size:clamp(30px,3.2vw,48px)}.panel{gap:13px}.fix{padding:14px 18px 16px}.shades i{width:38px;height:48px}.big b{font-size:52px}
 }
-@media(min-aspect-ratio:11/10) and (max-width:1000px){.nav nav{display:none}.nav .plain{margin-left:auto}.panel{width:37vw}.arch{display:none}body{font-size:15.5px}h2{font-size:29px}.finds li{padding:5px 0 7px}.finds li>b{font-size:17px}.finds li>p{font-size:15px}.fix{padding:11px 16px 13px}.big b{font-size:44px}.sill p{font-size:16px}.beat p{font-size:17px}.shades i{width:32px;height:42px}}
+@media(min-aspect-ratio:5/4) and (max-width:1000px){.nav nav{display:none}.nav .plain{margin-left:auto}.panel{width:37vw}.arch{display:none}body{font-size:15.5px}h2{font-size:29px}.finds li{padding:5px 0 7px}.finds li>b{font-size:17px}.finds li>p{font-size:15px}.fix{padding:11px 16px 13px}.big b{font-size:44px}.sill p{font-size:16px}.beat p{font-size:17px}.shades i{width:32px;height:42px}}
+
+@media(min-aspect-ratio:5/4) and (max-aspect-ratio:3/2){.tag b,.tag span{max-width:8.6rem;right:44px}.tag span{font-size:14.5px}.tag::before{width:34px}.tag.flip b,.tag.flip span{left:44px}.slot .panel{width:29vw}.arch{display:none}}
 
 /* no WebGL: a plain, readable page over the still picture */
 .flat section[style*='--len']{height:auto}.flat .stick,.flat .slot{position:relative;height:auto;padding:70px var(--gut)}
